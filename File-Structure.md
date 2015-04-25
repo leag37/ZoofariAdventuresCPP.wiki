@@ -5,6 +5,7 @@ Contains 3rd party executables for tools to make sure things can be properly set
 * Dia: http://dia-installer.de/
 * Graphviz: http://www.graphviz.org/
 * Doxygen: http://www.stack.nl/~dimitri/doxygen/index.html
+* MinGW: http://www.mingw.org/
 
 ## Build
 Directory where all build files are placed, including Visual Studio solution, etc.
