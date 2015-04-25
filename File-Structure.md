@@ -1,7 +1,11 @@
 # Root
 Root directory of repo. This contains the make file that invokes CMake, Doxygen, etc.
 ## 3rd
-Contains 3rd party executables for tools to make sure things can be properly set up on dev machine.
+Contains 3rd party executables for tools to make sure things can be properly set up on dev machine. 3rd party currently includes the following:
+* Dia: http://dia-installer.de/
+* Graphviz: http://www.graphviz.org/
+* Doxygen: http://www.stack.nl/~dimitri/doxygen/index.html
+
 ## Build
 Directory where all build files are placed, including Visual Studio solution, etc.
 ## Code
